@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilangku TEST</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hiasan-latar">
+  <span>1</span><span>A</span><span>🍎</span><span>2</span>
+  <span>B</span><span>⭐</span><span>3</span><span>C</span>
+  <span>🌈</span><span>4</span><span>🐝</span><span>5</span>
+  <span>✏️</span><span>6</span><span>🎈</span><span>7</span>
+  <span>8</span><span>🍓</span><span>9</span><span>10</span>
+</div>
+  <div class="latar-lucu">
+  <span style="top:5%; left:3%;">A</span>
+  <span style="top:15%; left:90%;">1</span>
+  <span style="top:30%; left:5%;">B</span>
+  <span style="top:45%; left:92%;">2</span>
+  <span style="top:60%; left:2%;">C</span>
+  <span style="top:75%; left:90%;">3</span>
+  <span style="top:85%; left:10%;">🌸</span>
+  <span style="top:10%; left:50%;">⭐</span>
+  <span style="top:90%; left:60%;">🍓</span>
+  <span style="top:40%; left:95%;">D</span>
+  <span style="top:20%; left:15%;">4</span>
+  <span style="top:70%; left:85%;">5</span>
+  <span style="top:5%; left:70%;">E</span>
+  <span style="top:55%; left:45%;">🎈</span>
+</div>
+
+  <!-- HALAMAN LOGIN -->
+  <div id="loginPage">
+    <h1>🌈 Bilangku</h1>
+    <p>Belajar Matematika Jadi Menyenangkan!</p>
+    <input type="text" id="inputNama" placeholder="Masukkan namamu">
+    <select id="pilihPeran">
+      <option>Siswa</option>
+      <option>Guru</option>
+    </select>
+    <button id="tombolMasuk">Masuk</button>
+  </div>
+
+  <!-- HALAMAN UTAMA -->
+  <div id="mainPage" class="hidden">
+    <h1>🌈 Bilangku</h1>
+    <p>Teman Belajar Matematika Kelas 1 SD</p>
+    <p>Halo, <b id="namaSiswa"></b>!</p>
+    <button id="tombolKeluar">Keluar</button>
+
+    <nav>
+      <button onclick="tampilHalaman('beranda')">Beranda</button>
+      <button onclick="tampilHalaman('materi')">Materi Bilangan</button>
+      <button onclick="tampilHalaman('nilaiTempat')">Nilai Tempat</button>
+      <button onclick="tampilHalaman('kuis')">Kuis</button>
+      <button onclick="tampilHalaman('pasangkan')">🧩 Pasangkan</button>
+    </nav>
+
+
+<section id="beranda" class="halaman">
+  <h2 id="haloNama">Halo, Teman!</h2>
+  <p>Selamat datang di BILANGKU! Yuk belajar bilangan sambil bermain.</p>
+  <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600" style="width:100%; max-width:380px; border-radius:25px; border:5px solid white; box-shadow:0 8px 20px rgba(255,150,180,0.3); display:block; margin:10px auto;">
+
+  <p style="font-size:45px; text-align:center; margin:5px;">🌸 📚 🎨 🧸 🌈 ⭐</p>
+
+  <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:10px;">
+    <img src="https://cdn-icons-png.flaticon.com/128/3462/3462023.png" width="70" style="background:#FFD6E8; padding:10px; border-radius:20px;">
+    <img src="https://cdn-icons-png.flaticon.com/128/590/590685.png" width="70" style="background:#C9F2D0; padding:10px; border-radius:20px;">
+    <img src="https://cdn-icons-png.flaticon.com/128/3069/3069078.png" width="70" style="background:#BDE0FE; padding:10px; border-radius:20px;">
+    <img src="https://cdn-icons-png.flaticon.com/128/1356/1356476.png" width="70" style="background:#E4C1F9; padding:10px; border-radius:20px;">
+  </div>
+</section>
+
+<section id="materi" class="halaman hidden">
+  <h2>📚 Materi Bilangan</h2>
+  <p>Bilangan adalah angka yang kita pakai untuk menghitung.</p>
+  <p>Contoh: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10</p>
+  <h3>Yuk Kenalan Sama Angka! Klik 🔊 Biar Bunyi!</h3>
+<div style="display:flex; gap:15px; flex-wrap:wrap; justify-content:center;">
+  <div style="background:white; padding:15px; border-radius:20px; width:140px; border:3px solid #FFD93D; text-align:center;">
+    <div style="font-size:70px;">1️⃣</div>
+    <div style="font-size:28px; font-weight:bold;">SATU</div>
+    <div style="font-size:28px;">🧱</div>
+    <button onclick="bacakan('satu')">🔊 Dengar</button>
+  </div>
+  <div style="background:white; padding:15px; border-radius:20px; width:140px; border:3px solid #87CEEB; text-align:center;">
+    <div style="font-size:70px;">2️⃣</div>
+    <div style="font-size:28px; font-weight:bold;">DUA</div>
+    <div style="font-size:28px;">🧱🧱</div>
+    <button onclick="bacakan('dua')">🔊 Dengar</button>
+  </div>
+  <div style="background:white; padding:15px; border-radius:20px; width:140px; border:3px solid #FFD93D; text-align:center;">
+    <div style="font-size:70px;">3️⃣</div>
+    <div style="font-size:28px; font-weight:bold;">TIGA</div>
+    <div style="font-size:28px;">🧱🧱🧱</div>
+    <button onclick="bacakan('tiga')">🔊 Dengar</button>
+  </div>
+  <div style="background:white; padding:15px; border-radius:20px; width:140px; border:3px solid #87CEEB; text-align:center;">
+    <div style="font-size:70px;">4️⃣</div>
+    <div style="font-size:28px; font-weight:bold;">EMPAT</div>
+    <div style="font-size:28px;">🧱🧱🧱🧱</div>
+    <button onclick="bacakan('empat')">🔊 Dengar</button>
+  </div>
+  <div style="background:white; padding:15px; border-radius:20px; width:140px; border:3px solid #FFD93D; text-align:center;">
+    <div style="font-size:70px;">5️⃣</div>
+    <div style="font-size:28px; font-weight:bold;">LIMA</div>
+    <div style="font-size:28px;">🧱🧱🧱🧱🧱</div>
+    <button onclick="bacakan('lima')">🔊 Dengar</button>
+  </div>
+</div>
+<h3>Yuk Lanjut 6 sampai 100!</h3>
+<div id="angkaOtomatis" style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center;"></div>
+</section>
+
+<section id="nilai" class="halaman hidden">
+  <h2>🏠 Nilai Tempat</h2>
+  <p>Setiap angka punya tempatnya!</p>
+  <p><b>Contoh: 45</b></p>
+  <p>Angka 4 di tempat Puluhan = 40</p>
+  <p>Angka 5 di tempat Satuan = 5</p>
+  <p>Jadi 45 = 40 + 5</p>
+
+  <br>
+<b>Contoh 2: 73</b>
+<p>Angka 7 di tempat Puluhan = 70</p>
+<p>Angka 3 di tempat Satuan = 3</p>
+<p>Jadi 73 = 70 + 3</p>
+
+<br>
+<b>Contoh 3: 128</b>
+<p>Angka 1 di tempat Ratusan = 100</p>
+<p>Angka 2 di tempat Puluhan = 20</p>
+<p>Angka 8 di tempat Satuan = 8</p>
+<p>Jadi 128 = 100 + 20 + 8</p>
+
+<br>
+<div class="ingat-ya">
+  <b>💡 Ingat Ya!</b>
+  <p>Baca nilai tempat dari kiri: Ratusan, Puluhan, baru Satuan.</p>
+</div>
+</section>
+<section id="kuis" class="halaman hidden">
+  <h2>🎯 Kuis Seru!</h2>
+  <p>Ayo jawab! Bener dapat 10 poin.</p>
+<h3>⭐ Skor: <span id="skorKuis">0</span></h3>
+  <div id="kotakKuis">
+<div id="infoKuis">Soal <span id="nomorSoal">1</span> dari 10 </div>   <h3 id="teksSoal">Angka 25 itu dibaca...?</h3>
+    <div id="pilihanKuis"></div>
+    <div id="pesanKuis"></div>
+    <button id="btnSoalBerikut" class="hidden">Soal Berikutnya ➡️</button>
+    <button id="btnUlangKuis" class="hidden">Main Lagi 🔄</button>
+  </div>
+</section>
+<section id="pasangkan" class="halaman hidden">
+  <h2>🧩 Pasangkan Angka!</h2>
+  <p>Klik angka, lalu klik nama bilangannya!</p>
+  <h3>⭐ Skor Pasangan: <span id="skorPasang">0</span></h3>
+  <p id="pesanPasang">Ayo mulai!</p>
+
+  <div style="display:flex; gap:20px; justify-content:center;">
+    <div style="display:flex; flex-direction:column; gap:10px;">
+      <button class="kartu" data-pasang="42">42</button>
+      <button class="kartu" data-pasang="73">73</button>
+      <button class="kartu" data-pasang="100">100</button>
+      <button class="kartu" data-pasang="85">85</button>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:10px;">
+      <button class="kartu" data-pasang="100">Seratus</button>
+      <button class="kartu" data-pasang="85">Delapan Puluh Lima</button>
+      <button class="kartu" data-pasang="42">Empat Puluh Dua</button>
+      <button class="kartu" data-pasang="73">Tujuh Puluh Tiga</button>
+    </div>
+  </div>
+  <br>
+  <button onclick="ulangPasang()">🔄 Ulangi</button>
+<button onclick="tampilHalaman('beranda')">🏠 Menu</button>
+</section>
+  
+
+  <script src="script.js"></script>
+<script>
+function tampilHalaman(nama) {
+  var wadah = document.getElementById('mainPage');
+if (wadah) {
+  wadah.style.display = 'block';
+  wadah.classList.remove('hidden');
+}
+  var semua = document.querySelectorAll('.halaman');
+  for (var i = 0; i < semua.length; i++) {
+    semua[i].style.display = 'none';
+  }
+  var pilih = document.getElementById(nama);
+  if (pilih) {
+    pilih.style.display = 'block';
+  }
+  window.scrollTo(0,0);
+}
+// Buka pertama kali langsung ke Materi
+
+</script>
+<script>
+  window.addEventListener('load', function() {
+    setTimeout(function() {
+      var m = document.getElementById('mainPage');
+      if (m) {
+        m.classList.add('hidden');
+        m.style.display = 'none';
+      }
+    }, 300);
+  });
+</script>
+</body>
+
+</html>
