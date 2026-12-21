@@ -1,0 +1,406 @@
+body {
+  font-family: 'Baloo 2', 'Comic Sans MS', sans-serif;
+  text-align: center;
+  background-color: #FFF9E6;
+  margin: 0;
+  padding: 20px;
+  font-size: 22px;
+}
+h1 { color: #FF6B00; font-size: 48px; }
+h2 { color: #2196F3; font-size: 36px; }
+p { font-size: 24px; }
+button {
+  background-color: #FFD93D;
+  color: #333;
+  padding: 18px 28px;
+  margin: 8px;
+  font-size: 24px;
+  font-weight: bold;
+  border: 3px solid #FF6B00;
+  border-radius: 20px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #87CEEB;
+  transform: scale(1.05);
+}
+input, select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+.hidden {
+  display: none !important;
+}
+/* MATERI BILANGAN 1-100 */
+#tampilAngkaBesar {
+  background: white;
+  border: 3px dashed #FF6D00;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 400px;
+}
+#angkaBesar {
+  font-size: 80px;
+  font-weight: bold;
+  color: #FF6D00;
+}
+#namaAngka {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+#gridAngka {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 8px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.kartu-angka {
+  background: #fff;
+  border: 2px solid #FFE0B2;
+  border-radius: 12px;
+  padding: 12px 0;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.kartu-angka:hover {
+  background: #FF6D00;
+  color: white;
+  transform: scale(1.1);
+}
+.kartu-angka.aktif {
+  background: #4CAF50;
+  color: white;
+}
+/* NILAI TEMPAT */
+.kotak-nilai {
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+#inputNilai {
+  padding: 12px;
+  font-size: 20px;
+  width: 140px;
+  border-radius: 12px;
+  border: 2px solid #FF6D00;
+  text-align: center;
+}
+#btnNilai {
+  padding: 12px 25px;
+  font-size: 18px;
+  background: #FF6D00;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+#hasilNilai {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+#kalimatNilai {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+#visualNilai {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+#kotakPuluhan, #kotakSatuan {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  min-height: 60px;
+}
+.blok-puluhan {
+  background: #2196F3;
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+.dot-satuan {
+  background: #FF9800;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+/* KUIS */
+#kotakKuis {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 550px;
+  margin: 0 auto;
+}
+#infoKuis {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+#pilihanKuis {
+  display: grid;
+  gap: 10px;
+  margin: 15px 0;
+}
+.tombol-pilihan {
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+  background: #f9f9f9;
+  cursor: pointer;
+}
+.tombol-pilihan:hover { background: #FFF3E0; }
+.tombol-pilihan.benar { background: #4CAF50; color: white; border-color: #4CAF50; }
+.tombol-pilihan.salah { background: #F44336; color: white; border-color: #F44336; }
+#pesanKuis { font-size: 20px; font-weight: bold; min-height: 30px; }
+#btnSoalBerikut, #btnUlangKuis {
+  padding: 12px 20px;
+  font-size: 16px;
+  background: #FF6D00;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+/* BIAR SEMUA YANG HIDDEN BENERAN HILANG */
+.hidden {
+  display: none !important;
+}
+.kartu{padding:15px 25px;font-size:20px;border-radius:12px;border:2px solid #0097b2;background:white;cursor:pointer}
+.kartu.pilih{background:#ffe082}
+.kartu.benar{background:#a5d6a7;border-color:green}
+/* --- TEMA PASTEL LUCU --- */
+body {
+  background: #FFF9F0 !important;
+  font-family: 'Baloo 2', sans-serif !important;
+  color: #5A4A6A !important;
+}
+h1, h2, h3 {
+  font-family: 'Fredoka', sans-serif !important;
+  color: #FF6B9D !important;
+}
+button {
+  background: #FFD6E8 !important;
+  color: #7A3E5E !important;
+  border: 3px solid white !important;
+  border-radius: 25px !important;
+  padding: 12px 22px !important;
+  font-family: 'Fredoka', sans-serif !important;
+  font-size: 18px !important;
+  box-shadow: 0 5px 0 #FF9EBD !important;
+  cursor: pointer;
+}
+button:hover {
+  transform: translateY(-2px);
+  background: #C9F2D0 !important;
+}
+.kartu {
+  background: #BDE0FE !important;
+  border: 3px solid white !important;
+  border-radius: 20px !important;
+  font-size: 22px !important;
+  font-weight: 800 !important;
+  color: #4A4E9E !important;
+  box-shadow: 0 5px 0 #8ECAE6 !important;
+}
+.kartu.pilih {
+  background: #FFD93D !important;
+  transform: scale(1.05);
+}
+.kartu.benar {
+  background: #C9F2D0 !important;
+  box-shadow: 0 5px 0 #7ED957 !important;
+}
+#mainPage {
+  background: white;
+  border-radius: 30px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(255, 150, 180, 0.2);
+}
+/* --- BACKGROUND PASTEL LUCU --- */
+body {
+  background: linear-gradient(135deg, #FFE3EC 0%, #FFF9C4 25%, #C9F2D0 50%, #BDE0FE 75%, #E4C1F9 100%) !important;
+  background-attachment: fixed !important;
+  min-height: 100vh;
+}
+
+/* Biar ada polkadot lucu */
+body::before {
+  content: "🌸 ⭐ 🍓 🎈 🧸 🌈 🍭 💖";
+  position: fixed;
+  top: 10px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 28px;
+  opacity: 0.35;
+  letter-spacing: 25px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Biar kotak putih di tengah tetap kelihatan */
+#mainPage, #loginPage {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-radius: 30px !important;
+  border: 5px solid white !important;
+  box-shadow: 0 15px 30px rgba(255, 150, 180, 0.3) !important;
+  position: relative;
+  z-index: 1;
+}
+/* --- LATAR HURUF & ANGKA LUCU --- */
+body {
+  background: linear-gradient(135deg, #FFE3EC, #FFF9C4, #C9F2D0, #BDE0FE, #E4C1F9) !important;
+  background-attachment: fixed !important;
+  overflow-x: hidden;
+}
+.latar-lucu {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+.latar-lucu span {
+  position: absolute;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 800;
+  font-size: 55px;
+  opacity: 0.35;
+  animation: melayang 4s ease-in-out infinite;
+}
+/* Warna-warni pastel bergantian */
+.latar-lucu span:nth-child(1){ color:#FF6B9D; }
+.latar-lucu span:nth-child(2){ color:#4A90D9; }
+.latar-lucu span:nth-child(3){ color:#FF9E2C; }
+.latar-lucu span:nth-child(4){ color:#2EC4B6; }
+.latar-lucu span:nth-child(5){ color:#9B5DE5; }
+.latar-lucu span:nth-child(6){ color:#FF6B9D; }
+.latar-lucu span:nth-child(11){ color:#4A90D9; }
+.latar-lucu span:nth-child(12){ color:#2EC4B6; }
+.latar-lucu span:nth-child(13){ color:#FF9E2C; }
+
+@keyframes melayang {
+  0%, 100% { transform: translateY(0) rotate(-8deg); }
+  50% { transform: translateY(-18px) rotate(8deg); }
+}
+
+/* Biar web tetap di depan */
+#loginPage, #mainPage {
+  position: relative;
+  z-index: 1;
+  background: rgba(255,255,255,0.92) !important;
+  border-radius: 30px !important;
+  border: 5px solid white !important;
+}
+/* PAKSA SEMBUNYI - PALING KUAT */
+#mainPage .halaman.hidden {
+  display: none !important;
+}
+#mainPage.hidden { display: none !important; }
+#loginPage.hidden { display: none !important; }
+#mainPage { display: none; }
+#mainPage.hidden, #loginPage.hidden {
+  display: none !important;
+}
+.hidden {
+  display: none !important;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#mainPage.hidden {
+  display: none !important;
+}
+.hidden {
+  display: none !important;
+}
+/* Latar jadi gak polos - ala Bilangku */
+body {
+  background-color: #FFF6E8 !important;
+  background-image:
+    radial-gradient(circle, #FFD6E8 18%, transparent 19%),
+    radial-gradient(circle, #FFE9A8 18%, transparent 19%),
+    radial-gradient(circle, #C8F2FF 18%, transparent 19%),
+    linear-gradient(180deg, #FFF9EF 0%, #FFEFD6 100%) !important;
+  background-size: 110px 110px, 90px 90px, 130px 130px, 100% 100% !important;
+  background-position: 0 0, 45px 60px, 80px 20px, 0 0 !important;
+}
+/* Hiasan huruf & angka melayang */
+body {
+  background-color: #FFF9EF !important;
+}
+
+.hiasan-latar {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hiasan-latar span {
+  position: absolute;
+  font-size: 48px;
+  font-weight: bold;
+  opacity: 0.16;
+}
+
+/* Atur posisi satu-satu biar nyebar */
+.hiasan-latar span:nth-child(1) { top: 5%; left: 3%; color: #FF6B9D; transform: rotate(-15deg); }
+.hiasan-latar span:nth-child(2) { top: 12%; left: 88%; color: #4EA8FF; transform: rotate(12deg); }
+.hiasan-latar span:nth-child(3) { top: 25%; left: 6%; }
+.hiasan-latar span:nth-child(4) { top: 40%; left: 92%; color: #FFB300; transform: rotate(-10deg); }
+.hiasan-latar span:nth-child(5) { top: 55%; left: 2%; color: #7ED957; transform: rotate(15deg); }
+.hiasan-latar span:nth-child(6) { top: 70%; left: 90%; }
+.hiasan-latar span:nth-child(7) { top: 85%; left: 5%; color: #FF6B9D; transform: rotate(10deg); }
+.hiasan-latar span:nth-child(8) { top: 8%; left: 45%; color: #FFB300; transform: rotate(-12deg); }
+.hiasan-latar span:nth-child(9) { top: 90%; left: 50%; }
+.hiasan-latar span:nth-child(10) { top: 30%; left: 45%; color: #4EA8FF; transform: rotate(20deg); }
+.hiasan-latar span:nth-child(11) { top: 60%; left: 48%; }
+.hiasan-latar span:nth-child(12) { top: 18%; left: 70%; color: #7ED957; transform: rotate(-18deg); }
+.hiasan-latar span:nth-child(13) { top: 75%; left: 30%; }
+.hiasan-latar span:nth-child(14) { top: 45%; left: 75%; color: #FF6B9D; transform: rotate(8deg); }
+.hiasan-latar span:nth-child(15) { top: 5%; left: 25%; }
+.hiasan-latar span:nth-child(16) { top: 88%; left: 80%; color: #4EA8FF; transform: rotate(-8deg); }
+.hiasan-latar span:nth-child(17) { top: 35%; left: 20%; color: #FFB300; }
+.hiasan-latar span:nth-child(18) { top: 65%; left: 70%; }
+.hiasan-latar span:nth-child(19) { top: 92%; left: 25%; color: #7ED957; transform: rotate(12deg); }
+.hiasan-latar span:nth-child(20) { top: 50%; left: 38%; color: #FF6B9D; }
+
+/* Biar tulisan utama tetap di depan hiasan */
+#mainPage, #loginPage {
+  position: relative;
+  z-index: 1;
+}
+.isi-langkah { display: none; padding: 10px; background: #f2f2f2; border-radius: 8px; }
+.tombol-langkah { width: 100%; text-align: left; padding: 10px; margin-top: 5px; border: none; background: #4CAF50; color: white; border-radius: 8px; cursor: pointer; }
